@@ -1,8 +1,8 @@
 <?php
 
 $user = "root"; 
-$password = ""; 
-$dsn = "mysql:host=localhost;port=3306";
+$password = "root"; 
+$dsn = "mysql:host=localhost;port=8889";
 
 $pdo = new PDO($dsn, $user, $password);
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); //Per mostrarmi gli errori 
